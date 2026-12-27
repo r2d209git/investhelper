@@ -1,0 +1,120 @@
+{
+  "fetchedAt": "2026-12-27T00:17:28.167Z",
+  "results": [
+    {
+      "id": "us_yield_spread_10y3m",
+      "ok": true,
+      "latest": {
+        "date": "2026-12-24",
+        "value": 0.58
+      }
+    },
+    {
+      "id": "us_core_capex_orders",
+      "ok": true,
+      "latest": {
+        "date": "2026-11-01",
+        "value": 88016
+      }
+    },
+    {
+      "id": "us_electronics_orders",
+      "ok": true,
+      "latest": {
+        "date": "2026-11-01",
+        "value": 31282
+      }
+    },
+    {
+      "id": "us_building_permits",
+      "ok": true,
+      "latest": {
+        "date": "2026-11-01",
+        "value": 1214
+      }
+    },
+    {
+      "id": "us_crude_stocks",
+      "ok": true,
+      "latest": {
+        "date": "2026-12-18",
+        "value": 423309
+      }
+    },
+    {
+      "id": "us_refinery_utilization",
+      "ok": true,
+      "latest": {
+        "date": "2026-12-18",
+        "value": 98.2
+      }
+    },
+    {
+      "id": "us_gas_storage",
+      "ok": true,
+      "latest": {
+        "date": "2026-12-18",
+        "value": 3655
+      }
+    },
+    {
+      "id": "kr_chip_exports",
+      "ok": true,
+      "latest": {
+        "date": "2026-12-20",
+        "value": 39279,
+        "yoy": 237.3
+      }
+    },
+    {
+      "id": "kr_chip_equipment_imports",
+      "ok": true,
+      "latest": {
+        "date": "2026-12-20",
+        "value": 2149,
+        "yoy": 19.7
+      }
+    },
+    {
+      "id": "kr_petroleum_exports",
+      "ok": true,
+      "latest": {
+        "date": "2026-12-20",
+        "value": 3529,
+        "yoy": 36.1
+      }
+    },
+    {
+      "id": "kr_oecd_cli",
+      "ok": true,
+      "latest": {
+        "date": "2026-11-01",
+        "value": 101.2788
+      }
+    },
+    {
+      "id": "us_bigtech_capex",
+      "ok": true,
+      "latest": {
+        "date": "2026-09-30",
+        "value": 201.923
+      }
+    },
+    {
+      "id": "us_chip_production",
+      "ok": true,
+      "latest": {
+        "date": "2026-11-01",
+        "value": 137.2035
+      }
+    },
+    {
+      "id": "usd_krw",
+      "ok": true,
+      "latest": {
+        "date": "2026-12-18",
+        "value": 1341.06
+      }
+    }
+  ]
+}

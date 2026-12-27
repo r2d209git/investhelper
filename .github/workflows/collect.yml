@@ -1,0 +1,45 @@
+name: collect # deploy.yml이 이 이름을 참조한다
+
+on:
+  schedule:
+    - cron: "40 1 * * *" # 매일 10:40 KST. 관세청 발표(09:00 KST)와 전날 미국 발표 이후
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: collector
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: collector/package-lock.json
+      - run: npm ci
+      - run: npm test
+      - id: collect
+        run: node src/cli.ts data
+        continue-on-error: true
+      - name: 바뀐 데이터 커밋
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet && exit 0
+          git commit -m "데이터 갱신 $(date -u +%F)"
+          git pull --rebase && git push
+      - name: 실패한 지표가 있으면 실행을 실패로 표시
+        if: steps.collect.outcome == 'failure'
+        run: |
+          jq -r '.results[] | select(.ok | not) | "::error::\(.id): \(.error)"' data/status.json
+          exit 1
