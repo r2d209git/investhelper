@@ -1,4 +1,4 @@
-{"id":"kr_petroleum_exports","name":"한국 석유제품 수출 (10일 단위)","source":"관세청 보도자료(정책브리핑, 공공누리 제1유형)","sourceUrl":"https://www.korea.kr/briefing/pressReleaseList.do","unit":"백만 달러(월초부터 누적)","frequency":"ten-day","publicUse":"ok","fetchedAt":"2026-12-27T00:16:20.218Z","observations":[
+{"id":"kr_petroleum_exports","name":"한국 석유제품 수출 (10일 단위)","source":"관세청 보도자료(정책브리핑, 공공누리 제1유형)","sourceUrl":"https://www.korea.kr/briefing/pressReleaseList.do","unit":"백만 달러(월초부터 누적)","frequency":"ten-day","publicUse":"ok","fetchedAt":"2026-12-27T00:20:43.792Z","observations":[
 {"date":"2025-10-10","value":1213,"yoy":6.2},
 {"date":"2025-10-20","value":2342,"yoy":10.9},
 {"date":"2025-11-10","value":991,"yoy":-14},
@@ -14,6 +14,7 @@
 {"date":"2026-04-10","value":1753,"yoy":38.6},
 {"date":"2026-04-20","value":3185,"yoy":48.4},
 {"date":"2026-05-10","value":1020,"yoy":2.4},
+{"date":"2026-05-20","value":3237,"yoy":46.3},
 {"date":"2026-06-10","value":1934,"yoy":68.7},
 {"date":"2026-06-20","value":3676,"yoy":39},
 {"date":"2026-07-10","value":1751,"yoy":22.7},

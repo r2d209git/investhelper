@@ -1,4 +1,4 @@
-{"id":"kr_chip_exports","name":"한국 반도체 수출 (10일 단위)","source":"관세청 보도자료(정책브리핑, 공공누리 제1유형)","sourceUrl":"https://www.korea.kr/briefing/pressReleaseList.do","unit":"백만 달러(월초부터 누적)","frequency":"ten-day","publicUse":"ok","fetchedAt":"2026-12-27T00:14:49.025Z","observations":[
+{"id":"kr_chip_exports","name":"한국 반도체 수출 (10일 단위)","source":"관세청 보도자료(정책브리핑, 공공누리 제1유형)","sourceUrl":"https://www.korea.kr/briefing/pressReleaseList.do","unit":"백만 달러(월초부터 누적)","frequency":"ten-day","publicUse":"ok","fetchedAt":"2026-12-27T00:20:43.792Z","observations":[
 {"date":"2025-10-10","value":4506,"yoy":47},
 {"date":"2025-10-20","value":8533,"yoy":20.2},
 {"date":"2025-11-10","value":3859,"yoy":17.7},
@@ -14,6 +14,7 @@
 {"date":"2026-04-10","value":8573,"yoy":152.5},
 {"date":"2026-04-20","value":18286,"yoy":182.5},
 {"date":"2026-05-10","value":8539,"yoy":149.8},
+{"date":"2026-05-20","value":21951,"yoy":202.1},
 {"date":"2026-06-10","value":11068,"yoy":205.8},
 {"date":"2026-06-20","value":25509,"yoy":188.4},
 {"date":"2026-07-10","value":11207,"yoy":193},
