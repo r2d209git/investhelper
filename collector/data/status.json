@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T00:19:18.449Z",
+  "fetchedAt": "2026-12-27T07:45:25.964Z",
   "results": [
     {
       "id": "us_yield_spread_10y3m",
@@ -86,11 +86,8 @@
     },
     {
       "id": "kr_oecd_cli",
-      "ok": true,
-      "latest": {
-        "date": "2026-11-01",
-        "value": 101.2788
-      }
+      "ok": false,
+      "error": "HTTP 500 sdmx.oecd.org"
     },
     {
       "id": "us_bigtech_capex",
