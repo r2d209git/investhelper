@@ -5,4 +5,4 @@
 - `app/`: 화면 (React, Vite)
 - `collector/`: 지표 수집 프로그램과 받은 데이터
 
-https://r2d209git.github.io/investhelper/ 
+앱 사용 : https://r2d209git.github.io/investhelper/ 
