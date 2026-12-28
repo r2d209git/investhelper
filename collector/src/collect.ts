@@ -4,6 +4,9 @@ export type Result =
   | { id: string; ok: true; observations: Observation[] }
   | { id: string; ok: false; error: string };
 
+// Node가 기본으로 보내는 "Accept-Language: *"에 OECD 서버가 500을 돌려주므로 언어를 명시한다.
+const HEADERS = { "User-Agent": "leading-indicator-collector/0.1", "Accept-Language": "en" };
+
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 /** 연결이 끊기거나 5xx·429이면 간격을 늘려 다시 시도한다. 그 밖의 4xx는 바로 실패로 둔다. */
@@ -12,7 +15,7 @@ export const httpGet: Fetcher = async (url) => {
   for (let i = 0; i < 5; i++) {
     if (i) await sleep(1500 * 2 ** (i - 1));
     try {
-      const res = await fetch(url, { signal: AbortSignal.timeout(25_000), headers: { "User-Agent": "leading-indicator-collector/0.1" } });
+      const res = await fetch(url, { signal: AbortSignal.timeout(25_000), headers: HEADERS });
       if (res.ok) return new Uint8Array(await res.arrayBuffer());
       last = new Error(`HTTP ${res.status} ${new URL(url).host}`);
       if (res.status < 500 && res.status !== 429) break;

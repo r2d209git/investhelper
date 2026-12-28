@@ -4,7 +4,7 @@ import assert from "node:assert/strict";
 import { strToU8, zipSync } from "fflate";
 import * as XLSX from "xlsx";
 import { cboeClose, censusSeries, eiaHistory, treasurySpread } from "../src/parsers.ts";
-import { collectAll } from "../src/collect.ts";
+import { collectAll, httpGet } from "../src/collect.ts";
 import type { Indicator } from "../src/types.ts";
 
 test("재무부: 차이 계산, 날짜순, 빈 칸 제외", () => {
@@ -66,4 +66,10 @@ test("연준 G.17·H.10, OECD", () => {
 test("관세청: PDF가 먼저 있어도 HWPX를 고른다", () => {
   const a = (id: number, n: string) => `<a href="/common/download.do?fileId=${id}&amp;tblKey=GMN">\n<img alt="x">${n}\n</a>`;
   assert.equal(hwpxId(a(1, "a.pdf") + a(2, "a.hwpx")), "2");
+});
+test("요청에 Accept-Language를 명시한다 (OECD는 기본값 *에 500을 돌려준다)", async (t) => {
+  let headers = new Headers();
+  t.mock.method(globalThis, "fetch", async (_: string, init: RequestInit) => { headers = new Headers(init.headers); return new Response("ok"); });
+  await httpGet("https://example.com/");
+  assert.equal(headers.get("accept-language"), "en");
 });
