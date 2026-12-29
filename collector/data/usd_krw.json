@@ -1,4 +1,4 @@
-{"id":"usd_krw","name":"원/달러 환율","source":"미국 연방준비제도","publicUse":"ok","sourceUrl":"https://www.federalreserve.gov/releases/h10/","unit":"원","frequency":"daily","fetchedAt":"2026-12-27T00:14:38.482Z","observations":[
+{"id":"usd_krw","name":"원/달러 환율","source":"미국 연방준비제도","publicUse":"ok","sourceUrl":"https://www.federalreserve.gov/releases/h10/","unit":"원","frequency":"daily","fetchedAt":"2026-12-29T00:00:06.498Z","observations":[
 {"date":"2000-01-03","value":1128},
 {"date":"2000-01-04","value":1122.5},
 {"date":"2000-01-05","value":1135},
@@ -6758,5 +6758,9 @@
 {"date":"2026-12-15","value":1340.51},
 {"date":"2026-12-16","value":1356.94},
 {"date":"2026-12-17","value":1343.68},
-{"date":"2026-12-18","value":1341.06}
+{"date":"2026-12-18","value":1341.06},
+{"date":"2026-12-21","value":1334.45},
+{"date":"2026-12-22","value":1336.92},
+{"date":"2026-12-23","value":1339.2},
+{"date":"2026-12-24","value":1333.06}
 ]}
