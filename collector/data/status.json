@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-12-29T08:49:33.610Z",
+  "fetchedAt": "2026-12-30T08:37:30.959Z",
   "results": [
     {
       "id": "us_yield_spread_10y3m",
       "ok": true,
       "latest": {
-        "date": "2026-12-28",
-        "value": 0.54
+        "date": "2026-12-29",
+        "value": 0.6
       }
     },
     {
