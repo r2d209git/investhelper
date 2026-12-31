@@ -1,4 +1,4 @@
-{"id":"us_crude_stocks","name":"미국 원유 재고","source":"미국 에너지정보청(EIA)","frequency":"weekly","publicUse":"ok","sourceUrl":"https://www.eia.gov/petroleum/supply/weekly/","unit":"천 배럴","fetchedAt":"2026-12-27T00:14:38.482Z","observations":[
+{"id":"us_crude_stocks","name":"미국 원유 재고","source":"미국 에너지정보청(EIA)","frequency":"weekly","publicUse":"ok","sourceUrl":"https://www.eia.gov/petroleum/supply/weekly/","unit":"천 배럴","fetchedAt":"2026-12-31T08:34:47.395Z","observations":[
 {"date":"1982-08-20","value":338764},
 {"date":"1982-08-27","value":336138},
 {"date":"1982-09-24","value":335586},
@@ -2306,5 +2306,6 @@
 {"date":"2026-11-27","value":422194},
 {"date":"2026-12-04","value":424555},
 {"date":"2026-12-11","value":422481},
-{"date":"2026-12-18","value":423309}
+{"date":"2026-12-18","value":423309},
+{"date":"2026-12-25","value":428269}
 ]}

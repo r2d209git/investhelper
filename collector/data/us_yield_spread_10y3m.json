@@ -1,4 +1,4 @@
-{"id":"us_yield_spread_10y3m","name":"미국 장단기 금리차 (10년-3개월)","source":"미국 재무부","sourceUrl":"https://home.treasury.gov/policy-issues/financing-the-government/interest-rate-statistics","unit":"%p","frequency":"daily","publicUse":"ok","fetchedAt":"2026-12-30T08:37:30.959Z","observations":[
+{"id":"us_yield_spread_10y3m","name":"미국 장단기 금리차 (10년-3개월)","source":"미국 재무부","sourceUrl":"https://home.treasury.gov/policy-issues/financing-the-government/interest-rate-statistics","unit":"%p","frequency":"daily","publicUse":"ok","fetchedAt":"2026-12-31T08:34:47.395Z","observations":[
 {"date":"2021-01-04","value":0.84},
 {"date":"2021-01-05","value":0.87},
 {"date":"2021-01-06","value":0.95},
@@ -1495,5 +1495,6 @@
 {"date":"2026-12-23","value":0.57},
 {"date":"2026-12-24","value":0.58},
 {"date":"2026-12-28","value":0.54},
-{"date":"2026-12-29","value":0.6}
+{"date":"2026-12-29","value":0.6},
+{"date":"2026-12-30","value":0.6}
 ]}

@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-30T08:37:30.959Z",
+  "fetchedAt": "2026-12-31T08:34:47.395Z",
   "results": [
     {
       "id": "us_yield_spread_10y3m",
       "ok": true,
       "latest": {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "value": 0.6
       }
     },
@@ -37,16 +37,16 @@
       "id": "us_crude_stocks",
       "ok": true,
       "latest": {
-        "date": "2026-12-18",
-        "value": 423309
+        "date": "2026-12-25",
+        "value": 428269
       }
     },
     {
       "id": "us_refinery_utilization",
       "ok": true,
       "latest": {
-        "date": "2026-12-18",
-        "value": 98.2
+        "date": "2026-12-25",
+        "value": 97.3
       }
     },
     {
