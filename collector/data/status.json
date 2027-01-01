@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-12-31T08:34:47.395Z",
+  "fetchedAt": "2027-01-01T08:53:59.262Z",
   "results": [
     {
       "id": "us_yield_spread_10y3m",
       "ok": true,
       "latest": {
-        "date": "2026-12-30",
-        "value": 0.6
+        "date": "2026-12-31",
+        "value": 0.75
       }
     },
     {
@@ -53,8 +53,8 @@
       "id": "us_gas_storage",
       "ok": true,
       "latest": {
-        "date": "2026-12-18",
-        "value": 3655
+        "date": "2026-12-25",
+        "value": 3576
       }
     },
     {

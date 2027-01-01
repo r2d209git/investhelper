@@ -1,4 +1,4 @@
-{"id":"us_gas_storage","name":"미국 천연가스 저장량","source":"미국 에너지정보청(EIA)","frequency":"weekly","publicUse":"ok","sourceUrl":"https://ir.eia.gov/ngs/ngs.html","unit":"Bcf","fetchedAt":"2026-12-27T00:14:38.482Z","observations":[
+{"id":"us_gas_storage","name":"미국 천연가스 저장량","source":"미국 에너지정보청(EIA)","frequency":"weekly","publicUse":"ok","sourceUrl":"https://ir.eia.gov/ngs/ngs.html","unit":"Bcf","fetchedAt":"2027-01-01T08:53:59.262Z","observations":[
 {"date":"2010-01-01","value":3117},
 {"date":"2010-01-08","value":2850},
 {"date":"2010-01-15","value":2607},
@@ -884,5 +884,6 @@
 {"date":"2026-11-27","value":3834},
 {"date":"2026-12-04","value":3811},
 {"date":"2026-12-11","value":3756},
-{"date":"2026-12-18","value":3655}
+{"date":"2026-12-18","value":3655},
+{"date":"2026-12-25","value":3576}
 ]}
